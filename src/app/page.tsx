@@ -13,14 +13,16 @@ export default function Home() {
       : undefined;
 
   return (
-    <main className="mx-auto flex max-w-md flex-col items-center px-4 py-12">
+    <main className="mx-auto flex min-h-screen max-w-md flex-col items-center px-7 pb-20 pt-8 sm:px-8 sm:pt-12">
       <div className="flex w-full justify-end">
         <ThemeToggle />
       </div>
 
-      <Profile name={profile.name} bio={profile.bio} image={image} />
+      <div className="mt-6 w-full sm:mt-10">
+        <Profile name={profile.name} bio={profile.bio} image={image} />
+      </div>
 
-      <ul className="mt-8 flex w-full flex-col gap-4">
+      <ul className="mt-12 flex w-full flex-col gap-4 sm:gap-5">
         {links.map((link) => (
           <li key={link.id}>
             <LinkCard link={link} />

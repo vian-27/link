@@ -7,14 +7,14 @@ export type LinkItem = {
 };
 
 export const profile = {
-  name: "김 동 욱",
-  bio: "신나는 초보 코더",
+  name: "김동욱",
+  bio: "아스날을 좋아하는 김구너 | 요즘은 AI개발에 관심이 많음",
   // public/ 폴더 안의 사진 경로. 파일이 없으면 이름 첫 글자가 대신 보입니다.
   image: "/profile.webp" as string,
 };
 
 export const links: LinkItem[] = [
-  { id: "github", title: "GitHub", url: "https://github.com" },
-  { id: "blog", title: "블로그", url: "https://example.com" },
-  { id: "instagram", title: "Instagram", url: "https://instagram.com" },
+  { id: "github", title: "깃허브", url: "https://github.com/vian-27" },
+  { id: "blog", title: "펨코", url: "https://www.fmkorea.net" },
+  { id: "email", title: "이메일", url: "mailto:5rigogi@hanmail.net" },
 ];

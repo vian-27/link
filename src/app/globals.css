@@ -1,3 +1,30 @@
+/* Pretendard: 한글·영문이 고르게 둥근 산세리프 (가변 폰트, 쓰는 글자만 받아오는 subset) */
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* 따뜻한 톤의 부드러운 그라데이션 배경.
+   body::before 에 고정해 두면 스크롤해도(모바일 포함) 배경이 흔들리지 않습니다. */
+@layer base {
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background:
+      radial-gradient(60% 45% at 15% 10%, rgba(255, 214, 186, 0.75), transparent 70%),
+      radial-gradient(55% 45% at 90% 25%, rgba(244, 196, 188, 0.55), transparent 70%),
+      radial-gradient(70% 50% at 50% 100%, rgba(233, 211, 190, 0.8), transparent 70%),
+      linear-gradient(165deg, #fbf7f1 0%, #f5ebe1 50%, #efe2d6 100%);
+  }
+
+  .dark body::before {
+    background:
+      radial-gradient(60% 45% at 15% 10%, rgba(164, 92, 58, 0.28), transparent 70%),
+      radial-gradient(55% 45% at 90% 25%, rgba(140, 70, 72, 0.22), transparent 70%),
+      radial-gradient(70% 50% at 50% 100%, rgba(120, 84, 56, 0.25), transparent 70%),
+      linear-gradient(165deg, #1d1815 0%, #191412 50%, #140f0d 100%);
+  }
+}
